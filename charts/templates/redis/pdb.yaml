@@ -13,5 +13,5 @@ spec:
   maxUnavailable: 1  # allows node drain; redis has no replica so brief downtime is expected during maintenance
   selector:
     matchLabels:
-      name: {{ .Values.redis.name_prefix }}
+      app.kubernetes.io/component: {{ .Values.redis.name_prefix }}
 {{- end }}

@@ -1,3 +1,9 @@
+## v1.2.0 (2026-12-15)
+
+### Feat
+
+- **release**: update Elitea to 2.0.9, add net policy for redis (#12)
+
 ## v1.1.0 (2026-11-16)
 
 ### Fix

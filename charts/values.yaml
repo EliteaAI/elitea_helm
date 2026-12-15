@@ -49,14 +49,14 @@ tolerations: []
 
 common:
   name_prefix: elitea
-  image: "ghcr.io/eliteaai/pylon:1.2.31"
+  image: "ghcr.io/eliteaai/pylon:1.2.32"
   tools_enabled: false # true | false
   elitea_repo_type: standard # standard | internal
-  release: "2.0.8"
+  release: "2.0.9"
 
   images:
-    curl: "curlimages/curl:8.23.0"
-    redis: "redis:8.10.3-alpine"
+    curl: "curlimages/curl:8.24.0"
+    redis: "redis:8.12.2-alpine"
     postgres: "pgvector/pgvector:0.8.7-pg18-trixie"
     deepwiki_worker: "ghcr.io/eliteaai/deepwiki-worker:1.0.8"
     inventory_worker: "ghcr.io/eliteaai/inventory-worker:1.0.8"

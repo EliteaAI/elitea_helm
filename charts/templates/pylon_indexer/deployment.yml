@@ -420,29 +420,11 @@ spec:
             - name: NAME_PREFIX
               value: "{{ .Values.common.name_prefix }}"
 
-            - name: RPC_HMAC_KEY
-              valueFrom:
-                secretKeyRef:
-                  name: {{ include "elitea.secretName" (dict "root" $ "prefix" $pi.name_prefix) }}
-                  key: rpc_hmac_key
-
-            - name: EVENT_HMAC_KEY
-              valueFrom:
-                secretKeyRef:
-                  name: {{ include "elitea.secretName" (dict "root" $ "prefix" $pi.name_prefix) }}
-                  key: event_hmac_key
-
             - name: INDEXER_HMAC_KEY
               valueFrom:
                 secretKeyRef:
                   name: {{ include "elitea.secretName" (dict "root" $ "prefix" $pi.name_prefix) }}
                   key: indexer_hmac_key
-
-            - name: EXPOSURE_HMAC_KEY
-              valueFrom:
-                secretKeyRef:
-                  name: {{ include "elitea.secretName" (dict "root" $ "prefix" $pi.name_prefix) }}
-                  key: exposure_hmac_key
 
             - name: MESH_HMAC_KEY
               valueFrom:
